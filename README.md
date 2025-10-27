@@ -1,0 +1,1 @@
+This repository contains beginner-friendly Python programs and examples designed to help new learners understand the basics of Python programming. It covers fundamental concepts such as variables, data types, loops, conditionals, functions, and file handling, with clear examples and comments for easy learning.
